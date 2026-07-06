@@ -1,10 +1,16 @@
-# Lab 6 — Spark ML Pipeline on Amazon EMR
+# Bank Customer Churn Prediction with Apache Spark
 
-## Customer Churn Prediction using Distributed Machine Learning
+[![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)](https://python.org)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Spark Version](https://img.shields.io/badge/spark-3.5.0-orange.svg)](https://spark.apache.org)
 
-This project implements a production-grade machine learning pipeline using **Apache Spark ML** on **Amazon EMR** to predict customer churn in a distributed computing environment. The implementation demonstrates enterprise-level data processing, feature engineering, model training, and evaluation on a cloud-based cluster.
+A production-grade machine learning pipeline using Apache Spark ML on Amazon EMR to predict customer churn in a distributed computing environment.
 
 ---
+
+## 📋 Overview
+
+This project implements a complete end-to-end ML pipeline for predicting customer churn using Apache Spark MLlib on Amazon EMR. The pipeline demonstrates enterprise-level distributed data processing, feature engineering, model training, and evaluation.
 
 ## 📊 Dataset
 
@@ -77,6 +83,19 @@ Prediction & Evaluation
 
 ---
 
+## 📁 Project Structure
+
+customer-churn-prediction-spark/
+├── churn_pipeline.py # Full pipeline (categorical + numerical)
+├── churn_pipeline_no_cat.py # Ablation study (numerical only)
+├── README.md # Project documentation
+├── requirements.txt 
+├── .gitignore
+└── data/ 
+└── Churn_Modelling.csv 
+
+---
+
 ## 🚀 Execution Instructions
 
 ### Baseline Model (Full Feature Set)
@@ -119,15 +138,6 @@ To quantify the contribution of categorical features, an ablation study was cond
 - The model benefits from demographic and location-based features
 
 ---
-
-## 📁 Repository Structure
-
-```
-.
-├── churn_pipeline.py          # Full pipeline (baseline model)
-├── churn_pipeline_no_cat.py   # Ablation pipeline (numerical features only)
-└── README.md                   # Project documentation
-```
 
 ### File Descriptions
 
@@ -174,3 +184,9 @@ This lab successfully demonstrates:
 - Pipeline follows **Spark ML best practices** for production deployments
 - Code is **cloud-agnostic** and transferable to other Spark environments
 - Results are **reproducible** given the same EMR configuration
+
+## 📝 Author
+
+GitHub: @akassymbekova
+Project Link: customer-churn-prediction-spark
+
