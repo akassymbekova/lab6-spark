@@ -168,13 +168,13 @@ To quantify the contribution of categorical features, an ablation study was cond
 
 This lab successfully demonstrates:
 
-1. ✅ Distributed machine learning pipeline development
-2. ✅ Amazon EMR cluster provisioning and management
-3. ✅ Spark ML API usage (Pipeline, Transformers, Estimators)
-4. ✅ Feature engineering in distributed environments
-5. ✅ Experimental methodology (ablation studies)
-6. ✅ HDFS data storage and access patterns
-7. ✅ YARN resource management integration
+1.  Distributed machine learning pipeline development
+2.  Amazon EMR cluster provisioning and management
+3.  Spark ML API usage (Pipeline, Transformers, Estimators)
+4.  Feature engineering in distributed environments
+5.  Experimental methodology (ablation studies)
+6.  HDFS data storage and access patterns
+7.  YARN resource management integration
 
 ---
 
